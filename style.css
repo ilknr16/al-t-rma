@@ -1,0 +1,56 @@
+body{
+    background-color: grey;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0px;
+}
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.menu a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+.menu a:hover{
+    color: orange;
+}
+.kapsayici{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.kart{
+    width: 250px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px gray;
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+    transition: 0.5s;
+}
+.hero{
+    text-align: center;
+    background-color: beige;
+    padding: 30px;
+}
+button{
+    background-color: green;
+    color: white;
+    border-radius: 15px;
+    border: none;
+    padding: 15px;
+    margin: 10px;
+    cursor: pointer;
+}
+.iletisim{
+    background-color: bisque;
+    color: black;
+}
+footer{
+    text-align: center;
+    margin-top: 30px;
+    color: white;
+}
